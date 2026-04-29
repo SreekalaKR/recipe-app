@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌐 Global Settings */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-950 text-white;
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, sans-serif;
+}
+
+/* 🔥 Modern Scrollbar Styling */
+
+/* WebKit Browsers (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent; /* cleaner look */
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(249, 115, 22, 0.6); /* soft orange */
+  border-radius: 999px;
+  border: 2px solid transparent; /* spacing effect */
+  background-clip: content-box;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(249, 115, 22, 0.9);
+}
+
+/* Firefox Support */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(249, 115, 22, 0.7) transparent;
+}
+
+/* ✨ Optional: Smooth scrolling inside containers */
+.custom-scroll {
+  scroll-behavior: smooth;
+}
